@@ -26,3 +26,4 @@ An indie developer based in Brazil, I build desktop software for Windows—handl
 
 - [ENFOCA T — site and download](https://martingfs.github.io/enfocat-site/)
 - Start a [Discussion](https://github.com/MartinGFS/enfocat-site/discussions) if you'd like to chat about any of the projects.
+- www.linkedin.com/in/martin-gregorio-fuentes-souza-8a384a3a2
