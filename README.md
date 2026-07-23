@@ -1,28 +1,28 @@
-# Hey, soy Martin 👋
+# Hey, I'm Martin 👋
 
-Indie developer en Brasil, construyo software de escritorio para Windows — de la idea al empaquetado final, solo.
-
----
-
-### 🚀 Lo que estoy construyendo
-
-**[ENFOCA T](https://martingfs.github.io/enfocat-site/)** — app de escritorio que observa cómo distribuís tu atención en la PC y te ayuda a recuperar el foco cuando te distraés. Electron + React + TypeScript, arquitectura local-first con SQLite. Publicada en Microsoft Store. Incluye una extensión de Chrome que alimenta al motor de clasificación con metadata de pestañas en tiempo real.
-
-**Navisense** — dashboard de evaluación de riesgo para navegación marítima. Python + Streamlit, en proceso de empaquetado como ejecutable standalone de Windows.
-
-**[Grafo de Investigación](https://martingfs.github.io/enfocat-site/grafo.html)** — herramienta de notas enlazadas tipo Obsidian, pero con tipos de nota fijos (Observación / Hipótesis / Experimento / Referencia) para distinguir dato crudo de idea sin probar. Un solo archivo HTML, sin backend, funciona offline.
+An indie developer based in Brazil, I build desktop software for Windows—handling everything solo, from the initial idea to final packaging.
 
 ---
 
-### 🛠️ Cómo trabajo
+### 🚀 What I'm building
 
-- De la arquitectura al empaquetado — todo el ciclo, sin equipo.
-- Local-first cuando tiene sentido: los datos del usuario se quedan en su dispositivo.
-- i18n desde el día uno — español, portugués e inglés en paralelo.
+**[ENFOCA T](https://martingfs.github.io/enfocat-site/)** — A desktop app that monitors how you distribute your attention on your PC and helps you regain focus when you get distracted. Built with Electron, React, and TypeScript; features a local-first architecture using SQLite. Available on the Microsoft Store. Includes a Chrome extension that feeds real-time tab metadata to the classification engine.
+
+**Navisense** — A risk assessment dashboard for maritime navigation. Built with Python and Streamlit; currently being packaged as a standalone Windows executable.
+
+**[Research Graph](https://martingfs.github.io/enfocat-site/grafo.html)** — A networked note-taking tool similar to Obsidian, but with fixed note types (Observation / Hypothesis / Experiment / Reference) to distinguish raw data from unverified ideas. A single HTML file with no backend; works offline.
 
 ---
 
-### 📬 Encontrame
+### 🛠️ How I work
 
-- [ENFOCA T — sitio y descarga](https://martingfs.github.io/enfocat-site/)
-- Abrí un [Discussion](https://github.com/MartinGFS/enfocat-site/discussions) si querés charlar sobre alguno de los proyectos.
+- From architecture to packaging—I handle the entire lifecycle solo.
+- Local-first whenever it makes sense: user data stays on their device.
+- i18n from day one—supporting Spanish, Portuguese, and English simultaneously.
+
+---
+
+### 📬 Find me
+
+- [ENFOCA T — site and download](https://martingfs.github.io/enfocat-site/)
+- Start a [Discussion](https://github.com/MartinGFS/enfocat-site/discussions) if you'd like to chat about any of the projects.
